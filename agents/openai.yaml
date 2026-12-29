@@ -1,0 +1,4 @@
+interface:
+  display_name: "cryodream · GitHub 发布标准"
+  short_description: "检查公开内容、规范提交、编写双语项目主页并验收发布版本和下载包"
+  default_prompt: "请用 $cryodream-release 按我的发布标准审查当前项目，列出发布范围与缺口，暂不上传。"
