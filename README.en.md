@@ -38,7 +38,15 @@ Expect file locations, missing deliverables and a list of things the agent could
 3. **Prepare one version.** Use `master` for stable versions and `develop` for integration in new projects. Respect existing branch conventions. Package the actual deliverable and link the tag to its source commit.
 4. **Verify as a visitor.** Open both pages, download the assets, compare SHA-256 digests, then follow the quick start in a clean directory. Report any checks that remain open.
 
-See [cryodream-illustrated-flow](https://github.com/ice-deep-dream/cryodream-illustrated-flow/blob/main/README.en.md) for a working example with an illustrated cover, an offline demo and an installable skill.
+## Choose a useful README visual
+
+If readers need to know where to return after a review, show the loop in a diagram. If they need to find a button, show a screenshot. For one command, the actual output often says enough.
+
+The ZIP follows the latest published release. To try the latest visual guidance, have the agent read [SKILL.md](SKILL.md) and the [standard](references/standard.md) in this checkout. With [cryodream-illustrated-flow](https://github.com/ice-deep-dream/cryodream-illustrated-flow/blob/main/README.en.md) installed, try the request below. The release workflow also works with plain steps and tables.
+
+> Use $cryodream-release to prepare Chinese and English READMEs. Pick a reproducible example. If readers need to compare paths, use $cryodream-illustrated-flow to show where the paths meet and where revisions go. Keep the edits local.
+
+[View the podcast diagram](https://github.com/ice-deep-dream/cryodream-illustrated-flow/blob/main/docs/podcast.en.svg) · [Download the interactive version](https://github.com/ice-deep-dream/cryodream-illustrated-flow/releases/latest/download/podcast.en.html)
 
 ## Optional Git hooks
 

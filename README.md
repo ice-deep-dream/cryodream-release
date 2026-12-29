@@ -31,7 +31,15 @@
 
 你会看到具体的文件位置、缺失的交付物和未验证项目。需要进一步制作时，明确说“只准备本地安装包”或指定要发布的仓库、版本和可见性。安装本身不会创建远程仓库、推送代码或更改 Git 设置。
 
-看看 [cryodream-illustrated-flow](https://github.com/ice-deep-dream/cryodream-illustrated-flow) 如何用一张插图、一份离线演示和一个安装包，给第一次来的读者三个入口。
+## 给 README 选一张有用的图
+
+读者想知道“被退回后该改哪一步”，一张带回路的图会比截取整个界面更清楚。读者在找按钮时，用真实截图。读者在确认一条命令的效果时，给出实际输出就够了。
+
+正式版 ZIP 随版本更新。要试用最新配图规则，请让智能体读取本仓库的 [SKILL.md](SKILL.md) 和 [发布标准](references/standard.md)。若已安装 [cryodream-illustrated-flow](https://github.com/ice-deep-dream/cryodream-illustrated-flow)，可以直接试下面的用法。缺少绘图 Skill 时仍可用文字和表格完成发布。
+
+> 用 $cryodream-release 准备中英文 README。选一个能复现的用例，如果读者需要比较分支，请用 $cryodream-illustrated-flow 画出两条路线的交汇点和退回步骤。先只改本地文档。
+
+[查看播客流程图](https://github.com/ice-deep-dream/cryodream-illustrated-flow/blob/main/docs/podcast.svg) · [下载同一用例的交互版](https://github.com/ice-deep-dream/cryodream-illustrated-flow/releases/latest/download/podcast.zh.html)
 
 ## 可选 · 给提交加上图标
 
